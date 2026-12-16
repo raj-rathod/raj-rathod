@@ -1,7 +1,5 @@
 <div align="center">
 
-<p><sub>WOW PROFILE · RAJ-RATHOD · LIVE</sub></p>
-
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=raj-rathod"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=raj-rathod&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F54914917%3Fu%3D122647d3e0ac752b66e08e64bcbe095ee518444e%26v%3D4&variant=living-identity&label=Rajesh%20Rathore&v=wow-living-identity-1&mode=light" />
   <img src="https://www.gitskins.com/api/section/hero?username=raj-rathod&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F54914917%3Fu%3D122647d3e0ac752b66e08e64bcbe095ee518444e%26v%3D4&variant=living-identity&label=Rajesh%20Rathore&v=wow-living-identity-1&mode=dark" width="100%" alt="Rajesh Rathore animated Living Identity portrait and ASCII name" />
