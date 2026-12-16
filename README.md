@@ -25,8 +25,8 @@
 <h2>What moves the work</h2>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/highlights?username=raj-rathod&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F54914917%3Fu%3D122647d3e0ac752b66e08e64bcbe095ee518444e%26v%3D4&items=JavaScript%3A%3ACurrent%20focus%7CCSS%3A%3AIn%20the%20build%20queue%7CTypeScript%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/highlights?username=raj-rathod&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F54914917%3Fu%3D122647d3e0ac752b66e08e64bcbe095ee518444e%26v%3D4&items=JavaScript%3A%3ACurrent%20focus%7CCSS%3A%3AIn%20the%20build%20queue%7CTypeScript%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=dark" width="100%" alt="Rajesh Rathore animated profile highlights" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/highlights?username=raj-rathod&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F54914917%3Fu%3D122647d3e0ac752b66e08e64bcbe095ee518444e%26v%3D4&items=Java%3A%3ACurrent%20focus%7CJavaScript%3A%3AIn%20the%20build%20queue%7CTypeScript%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/highlights?username=raj-rathod&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F54914917%3Fu%3D122647d3e0ac752b66e08e64bcbe095ee518444e%26v%3D4&items=Java%3A%3ACurrent%20focus%7CJavaScript%3A%3AIn%20the%20build%20queue%7CTypeScript%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=dark" width="100%" alt="Rajesh Rathore animated profile highlights" />
 </picture>
 
 <p align="center"><sub>Positioning is useful when the proof is close behind it.</sub></p>
