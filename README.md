@@ -65,6 +65,15 @@
 </tr>
 </table>
 
+### How [DSA-visualisation-in-angular](https://github.com/raj-rathod/DSA-visualisation-in-angular) works
+
+This is an Angular single-page app for learning data structures and algorithms through interactive visualizations.
+
+<a href="https://github.com/raj-rathod/DSA-visualisation-in-angular"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=raj-rathod&amp;repo=DSA-visualisation-in-angular&amp;theme=dark&amp;v=1797388653996">
+  <img alt="Architecture diagram of raj-rathod/DSA-visualisation-in-angular" src="https://www.gitskins.com/api/repo-diagram/image?owner=raj-rathod&amp;repo=DSA-visualisation-in-angular&amp;theme=dark&amp;v=1797388653996">
+</picture></a>
+
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
 <h2>Momentum, made visible</h2>
@@ -98,3 +107,4 @@
 <p><a href="https://github.com/raj-rathod">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/Rajesh946055">X</a></p>
 <p><sub>Rajesh Rathore </sub></p>
 </div>
+
