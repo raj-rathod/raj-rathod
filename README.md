@@ -4,7 +4,7 @@
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=raj-rathod&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F54914917%3Fu%3D122647d3e0ac752b66e08e64bcbe095ee518444e%26v%3D4&variant=living-identity&label=Rajesh%20Rathore&v=wow-living-identity-1&mode=light" />
   <img src="https://www.gitskins.com/api/section/hero?username=raj-rathod&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F54914917%3Fu%3D122647d3e0ac752b66e08e64bcbe095ee518444e%26v%3D4&variant=living-identity&label=Rajesh%20Rathore&v=wow-living-identity-1&mode=dark" width="100%" alt="Rajesh Rathore animated Living Identity portrait and ASCII name" />
 </picture></a>
-<p><strong>Frontend or full-stack engineer</strong> · Delhi</p>
+<p><strong>Java full-stack engineer</strong> · Delhi</p>
 <p>Turning design into code is my passion. As a full stack developer, I specialize in building scalable high-performance applications with intuitive and functional</p>
 <p><a href="https://github.com/raj-rathod">GitHub</a> &nbsp;·&nbsp; <a href="https://linktr.ee/rajesh_rathore">Website</a> &nbsp;·&nbsp; <a href="https://x.com/Rajesh946055">X</a></p>
 </div>
