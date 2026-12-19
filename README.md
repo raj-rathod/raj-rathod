@@ -6,7 +6,7 @@
 </picture></a>
 <p><strong>Java full-stack engineer</strong> · Delhi</p>
 <p>Turning design into code is my passion. As a full stack developer, I specialize in building scalable high-performance applications with intuitive and functional</p>
-<p><a href="https://github.com/raj-rathod">GitHub</a> &nbsp;·&nbsp; <a href="https://linktr.ee/rajesh_rathore">Website</a> &nbsp;·&nbsp; <a href="https://x.com/Rajesh946055">X</a></p>
+<p><a href="https://github.com/raj-rathod">GitHub</a> &nbsp;·&nbsp; <a href="https://raj-rathod.github.io/rajesh-rathore/">Portfolio</a> &nbsp;·&nbsp; <a href="https://x.com/Rajesh946055">X</a></p>
 </div>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
